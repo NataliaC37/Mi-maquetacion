@@ -1,0 +1,92 @@
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+}
+
+/* Barra superior */
+.componente-uno {
+  font-size: 20px;
+  background-color: #f9d2a2;
+  padding: 30px;
+  text-align: center;
+  font-weight: bold;
+  border-radius: 7px;
+  border: 1px solid black
+}
+
+/* Contenedor central con GRID */
+.contenedor-central {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columnas iguales */
+  gap: 20px; /* espacio entre tarjetas */
+  padding: 40px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Tarjetas */
+.tarjeta {
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #929191;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+
+
+/* Parte inferior */
+.tarjeta-bottom {
+  background-color: #f3f3f3;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+/* Barra inferior */
+.componente-dos {
+  background-color: #f38815;
+  padding: 30px;
+  text-align: center;
+  font-weight: bold;
+  border-radius: 5px;
+  border: 1px solid black;
+  font-size: 20px;
+}
+
+/* Parte superior */
+.tarjeta-top {
+  background-color: #e6b566;
+  flex: 2;
+  display: flex;
+  flex-direction: column; /* 👈 uno arriba del otro */
+  justify-content: center; /* 👈 centrado vertical */
+  align-items: center;     /* 👈 centrado horizontal */
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.tarjeta-top span {
+  display: block; /* 👈 cada span ocupa una línea */
+  text-align: center;
+}
